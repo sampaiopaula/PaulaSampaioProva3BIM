@@ -1,0 +1,20 @@
+.card {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  align-items: center;
+}
+
+.card img {
+  width: 200px; 
+  border-radius: 10px;
+  margin-right: 20px; /
+}
+
+.card div {
+  text-align: left;
+}
