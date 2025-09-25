@@ -54,20 +54,7 @@ export default function App() {
     getCharacterWithLastEpisode()
   }, [count, getCharacterWithLastEpisode])
 
-  // ✅ Requisito: Depois de que terminar todos os personagens ele deve voltar pro primeiro
+  //  Requisito: Depois de que terminar todos os personagens ele deve voltar pro primeiro
   
-  return (
-    <>
-      <div className="container">
-        <h1 className="title">Rick and Morty</h1>
-        {characters.map((char, index) => (
-          <Caracteristicas key={index} character={char} />
-        ))}
-      </div>
-
-      <div className="App">
-        <button onClick={() => getNextCharacter()}><p> PROXIMO</p></button>
-      </div>
-    </>
-  );
-}
+  
+  
